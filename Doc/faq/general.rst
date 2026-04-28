@@ -26,7 +26,7 @@ applications that need a programmable interface. Finally, Python is portable:
 it runs on many Unix variants including Linux and macOS, and on Windows.
 
 To find out more, start with :ref:`tutorial-index`.  The `Beginner's Guide to
-Python <https://wiki.python.org/moin/BeginnersGuide>`_ links to other
+Python <https://www.python.org/about/gettingstarted/>`_ links to other
 introductory tutorials and resources for learning Python.
 
 
@@ -200,7 +200,7 @@ I've never programmed before. Is there a Python tutorial?
 There are numerous tutorials and books available.  The standard documentation
 includes :ref:`tutorial-index`.
 
-Consult `the Beginner's Guide <https://wiki.python.org/moin/BeginnersGuide>`_ to
+Consult `the Beginner's Guide <https://www.python.org/about/gettingstarted/>`_ to
 find information for beginning Python programmers, including lists of tutorials.
 
 
@@ -261,8 +261,8 @@ written in 1991 and is now quite outdated.
 Are there any books on Python?
 ------------------------------
 
-Yes, there are many, and more are being published.  See the python.org wiki at
-https://wiki.python.org/moin/PythonBooks for a list.
+Yes, there are many, and more are being published.  See `the Python Books page
+<https://www.python.org/doc/>`_ for a list.
 
 You can also search online bookstores for "Python" and filter out the Monty
 Python references; or perhaps search for "Python" and "language".
@@ -440,7 +440,7 @@ that is written in Python using Tkinter.
 Emacs users will be happy to know that there is a very good Python mode for
 Emacs.  All of these programming environments provide syntax highlighting,
 auto-indenting, and access to the interactive interpreter while coding.  Consult
-`the Python wiki <https://wiki.python.org/moin/PythonEditors>`_ for a full list
+ `the Python Editors page <https://wiki.python.org/moin/PythonEditors>`_ for a full list
 of Python editing environments.
 
 If you want to discuss Python's use in education, you may be interested in

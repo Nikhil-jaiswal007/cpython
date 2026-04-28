@@ -594,7 +594,7 @@ and client-side web systems.
 .. XXX check if wiki page is still up to date
 
 A summary of available frameworks is maintained by Paul Boddie at
-https://wiki.python.org/moin/WebProgramming\ .
+https://www.python.org/\ .
 
 
 What module should I use to help with generating HTML?
@@ -603,7 +603,7 @@ What module should I use to help with generating HTML?
 .. XXX add modern template languages
 
 You can find a collection of useful links on the `Web Programming wiki page
-<https://wiki.python.org/moin/WebProgramming>`_.
+<https://www.python.org/>`_.
 
 
 How do I send mail from a Python script?
@@ -694,7 +694,7 @@ database.
 
 Support for most relational databases is available.  See the
 `DatabaseProgramming wiki page
-<https://wiki.python.org/moin/DatabaseProgramming>`_ for details.
+<https://www.python.org/>`_. for details.
 
 
 How do you implement persistent objects in Python?
